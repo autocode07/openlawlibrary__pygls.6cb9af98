@@ -170,7 +170,7 @@ def to_lsp_name(method_name):
         if ch == '_':
             continue
 
-        if m_chars[i - 1] == '_':
+        if m_chars[1 - i] == '_':
             m_replaced.append(ch.capitalize())
             continue
 
